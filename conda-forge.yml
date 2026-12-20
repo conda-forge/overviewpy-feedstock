@@ -5,5 +5,5 @@ conda_build:
   error_overlinking: true
 conda_forge_output_validation: true
 bot:
-  inspection: hint-grayskull
+  inspection: hint
 conda_build_tool: rattler-build
